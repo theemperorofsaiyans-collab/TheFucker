@@ -1,14 +1,14 @@
 {
   "name": "AFK Bot",
   "bot-account": {
-    "username": "Slobot00",
+    "username": "TheFucker",
     "password": "",
     "type": "offline"
   },
   "server": {
-    "ip": "slobtest1.aternos.me",
-    "port": 27586,
-    "version": "",
+    "ip": "babbonatalenonesiste.aternos.me",
+    "port": 21053,
+    "version": "26.3",
     "try-creative": false
   },
   "position": {
